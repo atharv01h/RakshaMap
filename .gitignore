@@ -1,0 +1,17 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+.env.*.local
+.rakshamap/
+playwright-report/
+test-results/
+coverage/
+*.tsbuildinfo
+*.db
+*.sqlite
+*.log
+.DS_Store
+Thumbs.db
+next-env.d.ts
