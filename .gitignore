@@ -1,5 +1,6 @@
 node_modules/
 .next/
+.vercel/
 out/
 .env
 .env.local
@@ -15,3 +16,6 @@ coverage/
 .DS_Store
 Thumbs.db
 next-env.d.ts
+
+.vercel
+.env*
