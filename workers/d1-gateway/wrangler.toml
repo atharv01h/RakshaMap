@@ -5,5 +5,5 @@ compatibility_date = "2025-05-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "rakshamap-india-db"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "cc3076b6-57ba-4697-8386-ce9b776a1267"
 
